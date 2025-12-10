@@ -1,0 +1,52 @@
+Cereza
+45
+Café
+89
+Lima
+23
+Naranja
+66
+Arándano
+78
+Arcoíris
+102
+Manzana
+123
+Frambuesa
+84
+Plátano
+111
+Piña colada
+145
+Mantequilla de maní
+178
+Mantequilla pecan
+98
+Limón
+74
+Chocolate
+134
+Fresa
+156
+Piña
+89
+Coco
+69
+Pastel de queso
+57
+Caramelo
+177
+Vainilla
+39
+Malvavisco
+93
+Caramelo de mantequilla
+77
+Calabaza
+109
+Menta
+157
+Oreo
+156
+Chocolate caliente
+165

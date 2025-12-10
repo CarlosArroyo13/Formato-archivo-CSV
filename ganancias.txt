@@ -1,0 +1,34 @@
+Sabor del helado         Ventas mensuales
+=============================================
+Cereza                            $  89.55
+Café                              $ 177.11
+Lima                              $  45.77
+Naranja                           $ 131.34
+Arándano                          $ 155.22
+Arcoíris                          $ 202.98
+Manzana                           $ 244.77
+Frambuesa                         $ 167.16
+Plátano                           $ 220.89
+Piña colada                       $ 288.55
+Mantequilla de maní               $ 354.22
+Mantequilla pecan                 $ 195.02
+Limón                             $ 147.26
+Chocolate                         $ 266.66
+Fresa                             $ 310.44
+Piña                              $ 177.11
+Coco                              $ 137.31
+Pastel de queso                   $ 113.43
+Caramelo                          $ 352.23
+Vainilla                          $  77.61
+Malvavisco                        $ 185.07
+Caramelo de mantequilla           $ 153.23
+Calabaza                          $ 216.91
+Menta                             $ 312.43
+Oreo                              $ 310.44
+Chocolate caliente                $ 328.35
+El sabor de Mantequilla de maní tuvo las ventas más altas de este mes con un total de $354.22
+El sabor de Lima tuvo las ventas más bajas de este mes con un total de $45.77
+El número total de batidos vendidos fue de: 2694
+El número total de ventas fue de: $5361.06
+El número total de ventas en promedio para cada batido fue de: $206.19
+El número total de batidos fue de: 26
